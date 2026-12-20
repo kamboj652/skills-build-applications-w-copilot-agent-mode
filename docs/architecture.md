@@ -38,6 +38,14 @@ Record your plan here before editing code.
 - Leaderboard approach:
 - Workout suggestions approach:
 
+1. Add Mongoose validation and defaults—required user fields, team name/mascot/members, activity references/type/minutes/points/date, and workout fields.
+2. Verify seed behavior—run npm run test:data --prefix octofit-tracker/backend.
+3. Implement API activity/team services first—ID validation, existing-reference checks, 4xx responses, points, and team member handling.
+4. Implement leaderboard aggregation, then personalized workout matching.
+5. Verify the API—run npm run test:api --prefix octofit-tracker/backend.
+6. Replace each pending frontend capability with API-backed loading, success, empty, and alert states, beginning with activities and teams, then leaderboard and workouts.
+7. Run frontend tests and both builds.
+
 ## Test plan
 
 Record the commands you run and what each failure means.
